@@ -1,0 +1,5 @@
+ Cây kè nhật là cây kiểng xanh quanh năm, lá đẹp nên được trồng khá phổ biến trong khuôn viên các biệt thự, khu nghỉ dưỡng sang trọng, trong công viên, trường học, nhà máy xí nghiệp hoặc trồng ở các dải phân cách đường phố…để tạo mỹ quan cho công trình và tạo bóng mát.
+Với ý nghĩa sinh tài cùng vẻ đẹp tao nhã, thân thiện nên cây kè nhật cũng được ưa chuộng trồng trong chậu làm cây nội thất văn phòng đặt cạnh cửa sổ, góc cầu thang hay trên bàn làm việc để giảm sát khí và mang lại sự giàu sang phú quý cho gia chủ.
+Hoanguyengreen chuyên nhận trồng và cung cấp cây Kè Nhật công trình, cây Kè Nhật cây xanh đô thị, cây Kè Nhật cho bóng mát, cây Kè Nhật trồng hàng rào. Giống cây Kè Nhật chất lượng tốt.
+website : [https://github.com/congtycayxanh/post/wiki/CAY-TUNG-BACH-TAN](https://github.com/congtycayxanh/post/wiki/CAY-TUNG-BACH-TAN)
+nguồn : [https://hoangnguyengreen.com/san-pham/cay-ke-nhat-p271.html ](https://hoangnguyengreen.com/san-pham/cay-ke-nhat-p271.html )
